@@ -1,0 +1,1 @@
+/home/krishang/fifo/synth/outputs/fifo_synth.sdc
